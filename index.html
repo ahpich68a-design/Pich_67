@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+    <meta charset='utf-8'>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <title>Menu</title>
+    <link rel='stylesheet' href='main.css'>
+</head>
+
+<style>
+    ul{
+        list-style-type: none;
+        padding: 0;
+        margin: 0;
+        display: flex;
+    }
+    .main{
+        width: 150px;
+        height: 50px;
+        background-color: rgb(255, 160, 255);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        position: relative;
+        cursor: pointer;
+    }
+    .menu{
+       position: absolute;
+       top: 100%;
+       display: none;
+    }
+
+    .menu li{
+        width: 150px;
+        height: 25px;
+        background-color: rgba(255, 160, 255, 0.78);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .main:hover .menu{
+        display: block;
+    }
+    .main:hover{
+        background-color: rgb(160, 223, 255);
+    }
+    .menu li:hover{
+        background-color: rgb(0, 255, 255);
+    }
+
+</style>
+<body>
+<ul>
+    <li class="main">Food Menu
+
+        <ul class="menu">
+            <li><a href="https://youtube.com">Youtube</a></li>
+            <li>Fried Rice</li>
+            <li>Chicken Soup</li>
+            <li>Beef Steak</li>
+            <li>Noodles</li>
+            <li>Salad</li>
+
+        </ul>
+
+    </li>
+     <li class="main">Drinks Menu
+
+        <ul class="menu">
+            <li><a href="https://youtube.com">Youtube</a></li>
+            <li>Coffee</li>
+            <li>Tea</li>
+            <li>Orange Juice</li>
+            <li>Milk Shake</li>
+            <li>Water</li>
+        </ul>
+
+    </li>
+    <li  class="main">Bread Menu
+
+        <ul class="menu">
+            <li><a href="https://youtube.com">Youtube</a></li>
+            <li>French Bread</li>
+            <li>Garlic Bread</li>
+            <li>Toast</li>
+            <li>Burger Bun</li>
+            <li>Sandwich Bread</li>
+
+        </ul>
+
+    </li>
+
+    <li class="main"> Cake Menu 
+
+        <ul class="menu">
+            <li><a href="https://youtube.com">Youtube</a></li>
+            <li>Chocolate Cake</li>
+            <li>Vanilla Cake</li>
+            <li>Cheese Cake</li>
+            <li>Fruit Cake</li>
+            <li>Red Velvet Cake</li>
+</ul>
+
+    </li>
+
+    <li class="main">Alcohol Menu
+
+        <ul class="menu">
+            <li><a href="https://youtube.com">Youtube</a></li>
+            <li>Beer</li>
+            <li>Wine</li>
+            <li>Whiskey</li>
+            <li>Vodka</li>
+            <li>Cocktail</li>
+
+        </ul>
+
+</body>
+</html>
